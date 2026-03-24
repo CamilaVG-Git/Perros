@@ -1,0 +1,11 @@
+C:\Users\User\Documents\Codigos2.0\Perros\Perros\bin\Debug\Perros.exe.config
+C:\Users\User\Documents\Codigos2.0\Perros\Perros\bin\Debug\Perros.exe
+C:\Users\User\Documents\Codigos2.0\Perros\Perros\bin\Debug\Perros.pdb
+C:\Users\User\Documents\Codigos2.0\Perros\Perros\obj\Debug\Perros.csproj.AssemblyReference.cache
+C:\Users\User\Documents\Codigos2.0\Perros\Perros\obj\Debug\Perros.frm_Perros.resources
+C:\Users\User\Documents\Codigos2.0\Perros\Perros\obj\Debug\Perros.Properties.Resources.resources
+C:\Users\User\Documents\Codigos2.0\Perros\Perros\obj\Debug\Perros.csproj.GenerateResource.cache
+C:\Users\User\Documents\Codigos2.0\Perros\Perros\obj\Debug\Perros.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\Codigos2.0\Perros\Perros\obj\Debug\Perros.exe
+C:\Users\User\Documents\Codigos2.0\Perros\Perros\obj\Debug\Perros.pdb
+C:\Users\User\Documents\Codigos2.0\Perros\Perros\obj\Debug\Perros.exe.config
